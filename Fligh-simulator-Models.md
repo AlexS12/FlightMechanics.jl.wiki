@@ -1,3 +1,7 @@
+* **Propagator**
+
+* **DynamicSystem**
+
 * **State**
   - **Position**
   - **Attitude**
@@ -22,8 +26,6 @@
   - **MassProperties**
   - **Propulsion**
     - **MassProperties**
-
-* **Propagator**
 
 * **PointForcesMoments**
 
